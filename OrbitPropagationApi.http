@@ -1,0 +1,6 @@
+@OrbitPropagationApi_HostAddress = http://127.0.0.1:5191
+
+GET {{OrbitPropagationApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
